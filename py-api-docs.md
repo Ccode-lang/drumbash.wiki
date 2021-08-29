@@ -1,6 +1,6 @@
 # This is the Python API docs
 The docs are made to make file operations easier. Currently, the api is not developed enough to make many docs.
-## drummer()
+## drumver()
 The drumver function is used to get the drum API version installed on the system.
 ```python
 import api
