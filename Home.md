@@ -1,1 +1,1 @@
-Welcome to the drumbash wiki!
+Welcome to the Drum Bash wiki!
