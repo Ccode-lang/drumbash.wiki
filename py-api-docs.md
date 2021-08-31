@@ -10,22 +10,22 @@ Output (may vary):
 ```
 drum bash py api 0.0.1
 ```
-## createfile()
+## file.create()
 The createfile() function is used to create files in the current directory.  
 It returns an integer error code.
 ```python
-error = api.createfile("test")
+error = api.file.create("test")
 print(str(error))
 ```
 Output:
 ```
 0
 ```
-## filecheck()
+## file.check()
 The filecheck() function is used to see if a file exists.
 It returns a bool value.
 ```python
-exists = api.filecheck("test")
+exists = api.file.check("test")
 if exists:
     print("file test exists")
 else:
